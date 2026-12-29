@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Henry, IT student and programmer</title>
+  <meta name="description" content="Portfolio of Henry, an Information Technology student at KNUST, Ghana, who is also a photographer, videographer and livestream technician: skills, media work, projects, education and contact details.">
+  <meta name="theme-color" content="#0a1a40">
+
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;800&display=swap">
+  <!-- skill logos: devicon.dev -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="logo" href="#home"><img src="images/icon.svg" alt="" width="28" height="28">Henry</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="small-button menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Home -->
+    <section class="hero wrap" id="home">
+      <div>
+        <div class="name-card">
+          <h1><span class="hello">Hello, I’m</span> <span class="name">Henry.</span></h1>
+          <!-- script.js moves a highlight across these -->
+          <ul class="roles" id="roles">
+            <li>IT Student</li>
+            <li>Programmer</li>
+            <li>Data Analyst</li>
+            <li>Photographer</li>
+            <li>Videographer</li>
+            <li>Livestream Technician</li>
+          </ul>
+        </div>
+        <p class="welcome">I’m studying Information Technology at KNUST in Kumasi. I write code and play with data, and when there’s an event on, you’ll find me behind a camera or running the livestream. Have a look around.</p>
+        <div class="actions">
+          <a class="button button-main" href="#projects">View My Projects</a>
+          <a class="button button-line" href="#contact">Contact Me</a>
+        </div>
+        <p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kumasi, Ghana</p>
+        <ul class="socials" id="socials"></ul>
+      </div>
+
+      <div class="hero-picture">
+        <svg class="circuit circuit-top" viewBox="0 0 260 200" aria-hidden="true">
+          <path pathLength="1" d="M30 170V122L92 60V40L132 0"/>
+          <path pathLength="1" d="M88 128L216 0"/>
+          <path class="dots" d="M30 78L108 0"/>
+          <circle cx="30" cy="176" r="6"/><circle cx="84" cy="132" r="6"/>
+        </svg>
+        <svg class="circuit circuit-bottom" viewBox="0 0 260 200" aria-hidden="true">
+          <path pathLength="1" d="M250 20L176 94V126L102 200"/>
+          <path pathLength="1" d="M260 74L134 200"/>
+          <path class="dots" d="M250 130L180 200"/>
+          <circle cx="250" cy="20" r="6"/>
+        </svg>
+        <!-- profile picture, square works best -->
+        <img class="portrait" src="images/profile.jpg" alt="Henry, smiling slightly, in a white T-shirt outdoors" width="570" height="570">
+      </div>
+    </section>
+
+    <!-- About me -->
+    <section class="section wrap about" id="about">
+      <div>
+        <h2>About me</h2>
+        <p class="lead">I’m Henry, a BSc Information Technology student with a growing interest in technology, digital creativity, and practical problem-solving.</p>
+        <p>I enjoy exploring the ideas and processes behind the technology we use every day, from how software is developed to how data can be transformed into useful information.</p>
+        <p>My interests span programming, data analysis, and graphic design. I enjoy writing code, working with data, and using Photoshop to turn creative concepts into visual designs.</p>
+        <p>As I continue my journey in IT, I’m focused on expanding my knowledge, gaining practical experience, and building solutions that make a difference.</p>
+      </div>
+      <ul class="traits">
+        <li>
+          <h3>Technology</h3>
+          <p>I like knowing how things work underneath, not only which button to press.</p>
+        </li>
+        <li>
+          <h3>Creativity</h3>
+          <p>I enjoy the design side as much as the code. If a page looks confusing, I can’t leave it alone.</p>
+        </li>
+        <li>
+          <h3>Problem-solving</h3>
+          <p>I don’t give up on a bug easily. I take it apart bit by bit until I find what’s wrong.</p>
+        </li>
+        <li>
+          <h3>Always learning</h3>
+          <p>There’s a lot I don’t know yet, and I’m fine with that. I pick things up by trying them.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section class="section wrap" id="skills">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>What I’ve been learning and using. <span id="skills-hint" hidden>Tap one to see what I made with it.</span></p>
+      </div>
+      <div class="skill-groups" id="skill-groups"></div>
+    </section>
+
+    <!-- Behind the camera -->
+    <section class="section wrap" id="media">
+      <div class="media">
+        <div>
+          <h2>Behind the camera</h2>
+          <p class="lead">I’m also a passionate photographer, videographer and livestream production technician.</p>
+        </div>
+        <div>
+          <p>I love combining creativity and technology to tell compelling stories, preserve memorable moments and bring events to life.</p>
+          <ul class="tags" aria-label="What I work with">
+            <li>Cameras</li>
+            <li>Audio and video equipment</li>
+            <li>OBS Studio</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="media-cards">
+        <li class="card">
+          <h3>Photography</h3>
+          <p>Capturing beautiful moments, so people can look back on them long after the day is over.</p>
+        </li>
+        <li class="card">
+          <h3>Videography</h3>
+          <p>Operating cameras and creating engaging video that tells the story of an event.</p>
+        </li>
+        <li class="card">
+          <h3>Livestream production</h3>
+          <p>Setting up the cameras, audio and video, then running the stream in OBS Studio for a smooth, high-quality broadcast.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section class="section wrap" id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects by technology"></div>
+      <p class="visually-hidden" id="filter-status" role="status"></p>
+      <div class="project-grid" id="project-grid"></div>
+      <!-- shows when there are no projects in script.js -->
+      <div class="card projects-empty" id="projects-empty" hidden>
+        <p class="lead">I’m still putting this section together. If you want to know what I’m working on, just ask.</p>
+        <a class="button button-line" href="#contact">Contact Me</a>
+      </div>
+      <noscript><p>Turn on JavaScript to see the skills, projects and contact links.</p></noscript>
+    </section>
+
+    <!-- Education -->
+    <section class="section wrap" id="education">
+      <div class="section-head">
+        <h2>Education and journey</h2>
+        <p>Where I’ve been, where I am now and where I’m heading.</p>
+      </div>
+      <!-- copy an <li> to add a step -->
+      <ol class="timeline">
+        <li>
+          <p class="when">Completed 2025</p>
+          <div class="step">
+            <h3>Senior high school</h3>
+            <p><strong>KNUST Senior High School (KNUST SHS)</strong>, Kumasi, Ghana.</p>
+          </div>
+        </li>
+        <li class="current">
+          <p class="when">Now</p>
+          <div class="step">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p><strong>Kwame Nkrumah University of Science and Technology (KNUST)</strong>, Kumasi, Ghana.</p>
+            <!-- TODO: add years -->
+          </div>
+        </li>
+        <li>
+          <p class="when">Alongside my degree</p>
+          <div class="step">
+            <h3>Building my skills</h3>
+            <p>Java, Python and C++ for programming, HTML, CSS and JavaScript for the web, plus data analysis and Photoshop.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Next</p>
+          <div class="step">
+            <h3>Developer and data analyst</h3>
+            <p>I’m looking for internships and projects where I can put all of this to use.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="section wrap" id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Got an internship, a project idea or an event you need covered? Write to me and I’ll get back to you.</p>
+      </div>
+      <div class="contact">
+        <ul class="contact-links" id="contact-links"></ul>
+
+        <form class="card contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field wide">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <div class="actions wide">
+            <button class="button button-main" type="submit">Send message</button>
+            <button class="button button-line" type="button" id="send-whatsapp">Send on WhatsApp</button>
+          </div>
+          <p class="form-status wide" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <p class="footer-name">Henry</p>
+        <p>IT student at KNUST, learning to build things that work.</p>
+      </div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home">Back to top</a></li>
+      </ul>
+      <p class="copyright">© <span id="year">2026</span> Henry, Kumasi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

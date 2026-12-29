@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="64" height="64" fill="#3563e9"/>
+<path d="M12 10h12v16h16V10h12v44H40V38H24v16H12z" fill="#ffffff"/>
+<rect x="24" y="26" width="16" height="12" fill="#63a8ff"/>
+</svg>
