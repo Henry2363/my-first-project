@@ -97,6 +97,12 @@ h3 { font-size: 1.3rem; font-weight: 600; }
 .name-card { padding: clamp(1.4rem, 3vw, 2.4rem); background: var(--second); border-radius: 22px; color: var(--text); }
 .hello { display: block; font-size: clamp(1.25rem, 2.2vw, 1.6rem); font-weight: 500; color: var(--text-soft); letter-spacing: 0; }
 .name { display: block; margin-top: .4rem; font-size: clamp(4rem, 10vw, 7.5rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #fff; }
+/* the greeting slides in, then the name pops up letter by letter */
+.hello { animation: hello-in .6s ease-out both; }
+.letters { white-space: nowrap; }
+.letters span { display: inline-block; transform-origin: 50% 100%; animation: letter-in .7s cubic-bezier(.3, 1.5, .5, 1) calc(.45s + var(--i) * .09s) both; }
+@keyframes hello-in { from { opacity: 0; transform: translateX(-1.5rem); } }
+@keyframes letter-in { from { opacity: 0; transform: translateY(.45em) rotate(10deg) scale(.7); } }
 .roles { position: relative; display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.75rem; }
 .roles li {
   position: relative; padding: .45rem .95rem;
